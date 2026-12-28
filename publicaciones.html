@@ -19,6 +19,9 @@
   <meta property="og:title" content="Archivo de Publicaciones — Fito Girolami" />
   <meta property="og:description" content="Listado oficial de libros y publicaciones culturales con registro editorial verificable." />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://lacasadelduende.art/guia-duendes-2027/og-guia-duendes-2027.jpg" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KY6MFZZ1SH"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-KY6MFZZ1SH');</script>
 
   <style>
 
@@ -105,6 +108,80 @@
       border-bottom-color: #5a3a8a;
     }
 
+    .pub-featured {
+      background: linear-gradient(135deg, #192c24 0%, #243b31 100%);
+      border: 1px solid #d4af37;
+      color: #fffdf7;
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .pub-featured:hover {
+      border-color: #e7c88e;
+      box-shadow: 0 10px 26px rgba(25, 44, 36, 0.22);
+    }
+
+    .pub-featured img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      display: block;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .pub-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #e7c88e;
+      margin-bottom: 8px;
+    }
+
+    .pub-featured .pub-title {
+      color: #fffdf7;
+      font-size: 22px;
+      font-weight: 600;
+    }
+
+    .pub-featured .meta {
+      color: #e2e8dd;
+    }
+
+    .pub-cta {
+      display: inline-block;
+      background: #e7c88e;
+      color: #192c24 !important;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 6px;
+      border-bottom: none !important;
+      margin-right: 14px;
+      margin-top: 8px;
+      text-decoration: none;
+    }
+
+    .pub-cta:hover {
+      background: #f6dda9;
+    }
+
+    .pub-featured .links a:not(.pub-cta) {
+      color: #e7c88e;
+      border-bottom-color: rgba(231, 200, 142, 0.45);
+    }
+
+    @media (max-width: 640px) {
+      .pub-featured {
+        grid-template-columns: 1fr;
+      }
+      .pub-featured img {
+        max-width: 180px;
+      }
+    }
+
     footer {
       text-align: center;
       padding: 30px;
@@ -126,6 +203,14 @@
     "url": "https://lacasadelduende.art",
     "jobTitle": "Artista e investigador cultural",
     "hasPart": [
+      {
+        "@type": "Book",
+        "name": "Guía definitiva sobre duendes — Volumen I (Edición 2027)",
+        "bookEdition": "Segunda edición revisada y ampliada (2027)",
+        "datePublished": "2027",
+        "numberOfPages": 186,
+        "url": "https://lacasadelduende.art/guia-duendes-2027/"
+      },
       {
         "@type": "Book",
         "name": "La Guía Definitiva sobre Duendes – Volumen 1",
@@ -166,7 +251,30 @@
     Libros publicados
   </div>
 
-
+  <div class="pub pub-featured">
+    <a href="/guia-duendes-2027/?utm_source=web_publicaciones&amp;utm_medium=catalogo&amp;utm_campaign=guia_2027&amp;src=web_publicaciones&amp;sck=publicaciones">
+      <img src="/guia-duendes-2027/portada-guia-duendes-2027.jpg" alt="Portada oficial de Guía definitiva sobre duendes — Volumen I, edición digital 2027" width="700" height="1050" />
+    </a>
+    <div>
+      <span class="pub-badge">Nueva edición revisada y ampliada · 2027</span>
+      <div class="pub-title">
+        Guía definitiva sobre duendes — Volumen I (Edición 2027)
+      </div>
+      <div class="meta">
+        Autor: Fito Girolami · Colaboración: Catalina Lucz-Ligeti<br>
+        Extensión: 186 páginas · 17 capítulos · 17 ilustraciones · 90 referencias<br>
+        Formato disponible: Edición digital (PDF) · US$ 9,99 vía Hotmart
+      </div>
+      <div class="links">
+        <a class="pub-cta" href="/guia-duendes-2027/?utm_source=web_publicaciones&amp;utm_medium=catalogo&amp;utm_campaign=guia_2027&amp;src=web_publicaciones&amp;sck=publicaciones">
+          Ver y comprar edición digital 2027 →
+        </a>
+        <a href="/guia-duendes-2027/fuentes/">
+          Fuentes documentales
+        </a>
+      </div>
+    </div>
+  </div>
 
   <div class="pub">
 
@@ -233,8 +341,8 @@
 
 <footer>
 
-  Archivo editorial — La Casa del Duende<br>
-  Ecuador
+  Archivo editorial — La Casa del Duende · Ecuador<br>
+  <a href="/" style="color:#5a3a8a">Volver al inicio</a>
 
 </footer>
 
